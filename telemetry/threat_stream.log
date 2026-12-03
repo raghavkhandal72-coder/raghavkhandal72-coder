@@ -1669,3 +1669,4 @@ test line 4
 [2026-11-30 13:38:45 UTC] telemetry: sync threat intelligence IOC stream from AbuseIPDB (seq_9018)
 [2026-12-01 08:57:15 UTC] kernel: inspect DOCKER-USER netfilter chain quarantine metrics (seq_20574)
 [2026-12-02 09:00:14 UTC] telemetry: sync threat intelligence IOC stream from AbuseIPDB (seq_3467)
+[2026-12-03 13:23:45 UTC] kql: optimize Azure Sentinel detection correlation queries (seq_18886)
