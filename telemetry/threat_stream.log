@@ -1671,3 +1671,4 @@ test line 4
 [2026-12-02 09:00:14 UTC] telemetry: sync threat intelligence IOC stream from AbuseIPDB (seq_3467)
 [2026-12-03 13:23:45 UTC] kql: optimize Azure Sentinel detection correlation queries (seq_18886)
 [2026-12-04 09:55:41 UTC] mitre: correlate suspicious credential stuffing attempts to T1110 (seq_25939)
+[2026-12-04 19:43:11 UTC] iac: audit kubernetes & terraform configurations against CIS (seq_7064)
