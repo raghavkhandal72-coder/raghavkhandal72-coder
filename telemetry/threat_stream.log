@@ -1673,3 +1673,4 @@ test line 4
 [2026-12-04 09:55:41 UTC] mitre: correlate suspicious credential stuffing attempts to T1110 (seq_25939)
 [2026-12-04 19:43:11 UTC] iac: audit kubernetes & terraform configurations against CIS (seq_7064)
 [2026-12-05 11:56:31 UTC] kernel: inspect DOCKER-USER netfilter chain quarantine metrics (seq_21546)
+[2026-12-06 00:57:20 UTC] metrics: ingest distributed honeypot TCP/UDP packet logs (seq_26809)
