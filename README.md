@@ -19,7 +19,16 @@
     </a>
   </p>
 
-  <!-- ═══════════════════ EXECUTIVE METRIC BADGES ═══════════════════ -->
+  ## 🚀 Latest Open Source — AI Agent Security Ecosystem
+
+| Project | What it does |
+|---|---|
+| [**mcp-keepalive**](https://github.com/raghavkhandal72-coder/mcp-keepalive) | Your MCP tools should not vanish mid-session — zero-config proxy with crash restart, session rehydration & request replay |
+| [**cybersec-agent-skills**](https://github.com/raghavkhandal72-coder/cybersec-agent-skills) | Security skills for AI coding agents that run real code — PQC migration, MCP security, SARIF + CBOM |
+| [**pqc-ast**](https://github.com/raghavkhandal72-coder/pqc-ast) | Inventory your codebase cryptography before you migrate it blind — tree-sitter scanner, CycloneDX CBOM |
+| [**agent-security-suite**](https://github.com/raghavkhandal72-coder/agent-security-suite) | Four Rust tools hardening local AI-agent workflows — schema locking, PII redaction, secrets injection, slopsquatting guard |
+
+<!-- ═══════════════════ EXECUTIVE METRIC BADGES ═══════════════════ -->
   <p align="center">
     <a href="https://github.com/raghavkhandal72-coder">
       <img src="https://img.shields.io/badge/OPERATIONAL_TENURE-8+_YEARS_(SINCE_2018)-ffaa00?style=for-the-badge&logo=clockify&logoColor=000&labelColor=0d1117" alt="Operational Since 2018" />
