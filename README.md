@@ -4,6 +4,10 @@
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=720&lines=Software+Developer;I+build+AI+agent+tools;Rust+%C2%B7+Python+%C2%B7+MCP;Open+source%2C+tested%2C+shipped" alt="Typing intro" />
+
+<br/>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghav-khandal/)
 [![Email](https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raghavkhandal72@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raghavkhandal72-coder)
@@ -20,6 +24,17 @@ I'm **Raghav Khandal**, a software developer who loves building tools other deve
 - 🌱 Always learning — currently deep into MCP internals and agent architecture
 - 💬 Ask me about Rust CLIs, MCP servers, or building developer tools
 - 📫 Reach me at **raghavkhandal72@gmail.com**
+
+
+```typescript
+const raghav = {
+  role: "Software Developer",
+  code: ["Rust", "Python"],
+  building: "AI agent tools — reliable & secure",
+  interests: ["MCP", "Cybersecurity", "Post-Quantum Crypto", "Open Source"],
+  challenge: "Making AI agents safe to run in production",
+};
+```
 
 ## 🚀 Featured Projects
 
@@ -65,12 +80,24 @@ I'm **Raghav Khandal**, a software developer who loves building tools other deve
 
 </div>
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=rust,py,git,github,linux,docker,vscode,bash&theme=dark" alt="Skill icons" />
+
+</div>
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=raghavkhandal72-coder&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavkhandal72-coder&layout=compact&theme=tokyonight&hide_border=true&hide=html,css&langs_count=6" alt="Top languages" height="165" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=raghavkhandal72-coder&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
 
 </div>
 
