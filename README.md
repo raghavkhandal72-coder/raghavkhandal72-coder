@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Raghav Khandal — Security Engineer · AI Agent Infrastructure" width="100%" />
+<img src="assets/header.svg" alt="Raghav Khandal — Open-Source Builder" width="100%" />
 
 <br/>
 
@@ -12,7 +12,7 @@
 
 ## About
 
-I'm a security engineer focused on **AI agent infrastructure** — the layer where autonomous tools connect to real systems, real credentials, and real data. My work sits at the intersection of **Model Context Protocol (MCP) reliability**, **post-quantum cryptography migration**, and **software supply-chain security**.
+I'm an open-source builder exploring **AI agent infrastructure** — the layer where autonomous tools connect to real systems, real credentials, and real data. My projects focus on **Model Context Protocol (MCP) reliability**, **post-quantum cryptography**, and **software supply-chain security**.
 
 I build in the open, in Rust and Python, with a simple standard: every tool ships with tests, documented limitations, and output formats (SARIF, CycloneDX CBOM) that plug into real security pipelines.
 
