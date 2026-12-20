@@ -43,24 +43,24 @@ const raghav = {
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/mcp-keepalive/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/mcp-keepalive">mcp-keepalive</a></h3>
       <p><b>Your MCP tools should not vanish mid-session.</b> Zero-config proxy with crash restart, session rehydration, and request replay.</p>
-      <p><code>Rust</code> · <code>MCP</code> · ✅ 12/12 tests</p>
+      <p><code>Rust</code> · <code>MCP</code> · ✅ 33/33 tests</p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/cybersec-agent-skills/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/cybersec-agent-skills">cybersec-agent-skills</a></h3>
       <p><b>Security skills for AI agents that run real code.</b> Six executable skills with SARIF + CBOM output.</p>
-      <p><code>Python</code> · <code>Agent Skills</code> · ✅ 39/39 evals</p>
+      <p><code>Python</code> · <code>Agent Skills</code> · ✅ 56/56 evals</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/pqc-ast/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/pqc-ast">pqc-ast</a></h3>
       <p><b>Inventory your crypto before you migrate it blind.</b> Tree-sitter scanner for quantum-vulnerable cryptography in 6 languages.</p>
-      <p><code>Rust</code> · <code>Tree-sitter</code> · ✅ 15/15 tests</p>
+      <p><code>Rust</code> · <code>Tree-sitter</code> · ✅ 34/34 tests</p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/agent-security-suite/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/agent-security-suite">agent-security-suite</a></h3>
       <p><b>Four tools that harden local AI-agent workflows.</b> mcp-lock, pii-shield, env-ghost, slop-guard.</p>
-      <p><code>Rust</code> · <code>Security Tools</code> · ✅ 33/33 tests</p>
+      <p><code>Rust</code> · <code>Security Tools</code> · ✅ 51/51 tests</p>
     </td>
   </tr>
 </table>
