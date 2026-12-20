@@ -6,12 +6,12 @@
   </defs>
   <rect width="1200" height="360" rx="20" fill="url(#bg)"/><rect width="1200" height="360" rx="20" fill="url(#d)"/>
   <rect width="1200" height="6" fill="url(#ac)"/>
-  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" fill="#64748B">
-    <text x="880" y="92">const raghav = {</text>
-    <text x="906" y="124">role: <tspan fill="#38BDF8">"developer"</tspan>,</text>
-    <text x="906" y="156">builds: [<tspan fill="#34D399">"AI tools"</tspan>, <tspan fill="#34D399">"security"</tspan>],</text>
-    <text x="906" y="188">stack: [<tspan fill="#F59E0B">"Rust"</tspan>, <tspan fill="#F59E0B">"Python"</tspan>]</text>
-    <text x="880" y="220">};</text>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#64748B">
+    <text x="812" y="92">const raghav = {</text>
+    <text x="834" y="124">role: <tspan fill="#38BDF8">"developer"</tspan>,</text>
+    <text x="834" y="156">builds: <tspan fill="#34D399">"AI tools"</tspan>,</text>
+    <text x="834" y="188">stack: [<tspan fill="#F59E0B">"Rust"</tspan>, <tspan fill="#F59E0B">"Python"</tspan>]</text>
+    <text x="812" y="220">};</text>
   </g>
   <text x="64" y="86" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" letter-spacing="5" fill="#38BDF8" font-weight="700">SOFTWARE DEVELOPER · OPEN SOURCE</text>
   <text x="60" y="156" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="68" fill="#F8FAFC" font-weight="800">Raghav Khandal</text>
