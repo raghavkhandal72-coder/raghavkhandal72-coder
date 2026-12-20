@@ -43,7 +43,7 @@ const raghav = {
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/mcp-keepalive/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/mcp-keepalive">mcp-keepalive</a></h3>
       <p><b>Your MCP tools should not vanish mid-session.</b> Zero-config proxy with crash restart, session rehydration, and request replay.</p>
-      <p><code>Rust</code> · <code>MCP</code> · ✅ 33/33 tests</p>
+      <p><code>Rust</code> · <code>MCP</code> · ✅ 39/39 tests</p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/cybersec-agent-skills/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/cybersec-agent-skills">cybersec-agent-skills</a></h3>
@@ -60,7 +60,7 @@ const raghav = {
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/agent-security-suite/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/agent-security-suite">agent-security-suite</a></h3>
       <p><b>Four tools that harden local AI-agent workflows.</b> mcp-lock, pii-shield, env-ghost, slop-guard.</p>
-      <p><code>Rust</code> · <code>Security Tools</code> · ✅ 54/54 tests</p>
+      <p><code>Rust</code> · <code>Security Tools</code> · ✅ 60/60 tests</p>
     </td>
   </tr>
 </table>
