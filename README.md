@@ -1,67 +1,95 @@
 <div align="center">
 
-# Raghav Khandal
+<img src="./assets/header.svg" width="100%" alt="Raghav Khandal — Security Engineer · AI Agent Infrastructure" />
 
-### Security Engineer · AI Agent Infrastructure · Open Source Builder
+<br/>
 
-I build open-source tools that keep AI agents **alive, honest, and safe** — reliable MCP infrastructure, executable security skills, and post-quantum readiness for real codebases.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghav-khandal/)
+[![Email](https://img.shields.io/badge/Email-raghavkhandal72%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raghavkhandal72@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-raghavkhandal72--coder-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raghavkhandal72-coder)
 
 </div>
 
----
+## 👋 About
+
+I'm a security engineer focused on the infrastructure layer of AI agents — the part that decides whether an agent workflow survives a crash, resists a poisoned tool, keeps secrets out of prompts, and stays ready for the post-quantum transition. My open-source work is small, single-purpose, heavily tested tools: no accounts, no telemetry, no cloud dependency.
+
+- 🔭 Currently building the **AI Agent Security Ecosystem** below
+- 🛡️ Background in detection engineering — Microsoft Sentinel & KQL hunting
+- 🦀 Rust for systems tools, Python for agent skills and automation
+- 🌱 Interested in MCP reliability, agent hardening, and PQC migration
 
 ## 🚀 Featured Open Source — AI Agent Security Ecosystem
 
-| Project | What it does | Stack | Proof |
-|---|---|---|---|
-| [**mcp-keepalive**](https://github.com/raghavkhandal72-coder/mcp-keepalive) | MCP tools should not vanish mid-session: crash restart, session rehydration, and request replay | Rust | 12/12 tests |
-| [**cybersec-agent-skills**](https://github.com/raghavkhandal72-coder/cybersec-agent-skills) | Executable security skills for AI coding agents, with SARIF + CBOM output | Python | 39/39 evals |
-| [**pqc-ast**](https://github.com/raghavkhandal72-coder/pqc-ast) | Tree-sitter scanner that inventories quantum-vulnerable cryptography, with CycloneDX CBOM output | Rust | 15/15 tests |
-| [**agent-security-suite**](https://github.com/raghavkhandal72-coder/agent-security-suite) | `mcp-lock`, `pii-shield`, `env-ghost`, and `slop-guard` — local hardening tools for AI-agent workflows | Rust | 33/33 tests |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/mcp-keepalive/main/assets/logo.svg" width="28" align="center" /> <a href="https://github.com/raghavkhandal72-coder/mcp-keepalive">mcp-keepalive</a></h3>
+      <p><b>Your MCP tools should not vanish mid-session.</b> Zero-config stdio proxy with crash restart, session rehydration, and in-flight request replay.</p>
+      <p><code>Rust</code> · <code>MCP</code> · ✅ 12/12 tests</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/cybersec-agent-skills/main/assets/logo.svg" width="28" align="center" /> <a href="https://github.com/raghavkhandal72-coder/cybersec-agent-skills">cybersec-agent-skills</a></h3>
+      <p><b>Security skills for AI agents that run real code.</b> Six executable skills — PQC migration, MCP security, supply-chain hardening — with SARIF + CBOM output.</p>
+      <p><code>Python</code> · <code>Agent Skills</code> · ✅ 39/39 evals</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/pqc-ast/main/assets/logo.svg" width="28" align="center" /> <a href="https://github.com/raghavkhandal72-coder/pqc-ast">pqc-ast</a></h3>
+      <p><b>Inventory your crypto before you migrate it blind.</b> Tree-sitter scanner for quantum-vulnerable cryptography across 6 languages, CycloneDX CBOM + SARIF.</p>
+      <p><code>Rust</code> · <code>Tree-sitter</code> · ✅ 15/15 tests</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/agent-security-suite/main/assets/logo.svg" width="28" align="center" /> <a href="https://github.com/raghavkhandal72-coder/agent-security-suite">agent-security-suite</a></h3>
+      <p><b>Four tools that harden local AI-agent workflows.</b> mcp-lock (schema rug-pull blocker), pii-shield, env-ghost, slop-guard.</p>
+      <p><code>Rust</code> · <code>Security Tools</code> · ✅ 33/33 tests</p>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Core Stack
 
 <div align="center">
 
-![Rust](https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=white)
-![Model Context Protocol](https://img.shields.io/badge/Model%20Context%20Protocol-0d1117?style=flat-square)
-![Post-Quantum Cryptography](https://img.shields.io/badge/Post--Quantum%20Cryptography-0d1117?style=flat-square)
-![SARIF](https://img.shields.io/badge/SARIF-0d1117?style=flat-square)
-![CycloneDX](https://img.shields.io/badge/CycloneDX-0d1117?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0d1117?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-7C3AED?style=for-the-badge&logo=anthropic&logoColor=white)
+![PQC](https://img.shields.io/badge/Post--Quantum_Crypto-0284C7?style=for-the-badge&logo=letsencrypt&logoColor=white)
+![SARIF](https://img.shields.io/badge/SARIF-DC2626?style=for-the-badge&logo=github&logoColor=white)
+![CycloneDX](https://img.shields.io/badge/CycloneDX_CBOM-059669?style=for-the-badge&logo=owasp&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Azure Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![KQL](https://img.shields.io/badge/KQL-512BD4?style=for-the-badge&logo=databricks&logoColor=white)
 
 </div>
 
 ## 🔭 Focus Areas
 
-- **MCP and agent infrastructure reliability** — session persistence, crash recovery, and replay for tool-using agents.
-- **Agent security** — tool-schema integrity, PII redaction, secrets handling, and supply-chain guardrails for local agent workflows.
-- **Post-quantum migration readiness** — cryptographic inventory and CBOM generation before migration begins.
-- **Supply-chain security** — CI hardening and dependency risk reduction for open-source projects.
-- **Detection engineering** — Microsoft Sentinel and KQL-based detection, carried over from earlier security work.
+| Area | What I work on |
+|---|---|
+| **Agent reliability** | MCP session survival, crash recovery, request replay |
+| **Agent security** | Tool-schema integrity, PII/secret redaction, secrets injection |
+| **Post-quantum readiness** | Crypto inventory, CBOM generation, migration planning |
+| **Supply-chain security** | Slopsquatting/typosquat defense, CI hardening, SHA-pinned actions |
+| **Detection engineering** | Microsoft Sentinel, KQL hunting, threat detection |
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=raghavkhandal72-coder&show_icons=true&theme=tokyonight&hide_border=true" alt="Raghav Khandal's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavkhandal72-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=raghavkhandal72-coder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavkhandal72-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=raghavkhandal72-coder&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
-
-## 🤝 Connect
-
-- **GitHub:** [@raghavkhandal72-coder](https://github.com/raghavkhandal72-coder)
-- **LinkedIn:** [raghav-khandal](https://www.linkedin.com/in/raghav-khandal/)
-- **Email:** [raghavkhandal72@gmail.com](mailto:raghavkhandal72@gmail.com)
-- **Project questions:** open an issue or start a discussion on the relevant repository above.
 
 ---
 
 <div align="center">
 
-<sub>If a project saves you a restart, a rug-pull, or a blind migration — a ⭐ helps other builders find it.</sub>
+**Building in the open.** If a project saves you a restart, a rug-pull, or a blind migration — a ⭐ helps other builders find it.
 
 </div>
