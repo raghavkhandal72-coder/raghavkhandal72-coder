@@ -1,68 +1,84 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Raghav Khandal — Open-Source Builder" width="100%" />
+<img src="assets/header.svg" alt="Raghav Khandal — Software Developer" width="100%" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-raghav--khandal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghav-khandal/)
-[![Email](https://img.shields.io/badge/Email-Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:raghavkhandal72@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/raghavkhandal72-coder)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghav-khandal/)
+[![Email](https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raghavkhandal72@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raghavkhandal72-coder)
 
 </div>
 
-## About
+## 👋 About Me
 
-I'm an open-source builder exploring **AI agent infrastructure** — the layer where autonomous tools connect to real systems, real credentials, and real data. My projects focus on **Model Context Protocol (MCP) reliability**, **post-quantum cryptography**, and **software supply-chain security**.
+I'm **Raghav Khandal**, a software developer who loves building tools other developers actually use. My current focus is **AI agent tooling** — making Model Context Protocol (MCP) servers reliable, and keeping agent workflows secure.
 
-I build in the open, in Rust and Python, with a simple standard: every tool ships with tests, documented limitations, and output formats (SARIF, CycloneDX CBOM) that plug into real security pipelines.
+- 🔭 Currently building an **open-source AI agent security ecosystem** — four tools, all tested, all public
+- 🦀 I write **Rust** for speed and safety, **Python** for automation and security tooling
+- 🔐 Interested in **cybersecurity, post-quantum cryptography, and supply-chain security**
+- 🌱 Always learning — currently deep into MCP internals and agent architecture
+- 💬 Ask me about Rust CLIs, MCP servers, or building developer tools
+- 📫 Reach me at **raghavkhandal72@gmail.com**
 
-## Featured Work — AI Agent Security Ecosystem
+## 🚀 Featured Projects
 
 <table>
-  <thead><tr><th width="27%">Project</th><th width="53%">What it does</th><th width="20%">Proof</th></tr></thead>
-  <tbody>
-    <tr><td><b><a href="https://github.com/raghavkhandal72-coder/mcp-keepalive">mcp-keepalive</a></b></td><td>Zero-config MCP stdio proxy — crash restart with backoff, session rehydration, and in-flight request replay so tools don't vanish mid-session</td><td>Rust<br/>12/12 tests</td></tr>
-    <tr><td><b><a href="https://github.com/raghavkhandal72-coder/cybersec-agent-skills">cybersec-agent-skills</a></b></td><td>Six executable security skills for AI agents — PQC migration, MCP security, supply-chain hardening — emitting SARIF + CycloneDX CBOM</td><td>Python<br/>39/39 evals</td></tr>
-    <tr><td><b><a href="https://github.com/raghavkhandal72-coder/pqc-ast">pqc-ast</a></b></td><td>Tree-sitter scanner that inventories quantum-vulnerable cryptography across Rust, Python, JS/TS, and Go before you migrate blind</td><td>Rust<br/>15/15 tests</td></tr>
-    <tr><td><b><a href="https://github.com/raghavkhandal72-coder/agent-security-suite">agent-security-suite</a></b></td><td>Four hardening tools for local agent workflows: <code>mcp-lock</code>, <code>pii-shield</code>, <code>env-ghost</code>, <code>slop-guard</code></td><td>Rust<br/>33/33 tests</td></tr>
-  </tbody>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/mcp-keepalive/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/mcp-keepalive">mcp-keepalive</a></h3>
+      <p><b>Your MCP tools should not vanish mid-session.</b> Zero-config proxy with crash restart, session rehydration, and request replay.</p>
+      <p><code>Rust</code> · <code>MCP</code> · ✅ 12/12 tests</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/cybersec-agent-skills/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/cybersec-agent-skills">cybersec-agent-skills</a></h3>
+      <p><b>Security skills for AI agents that run real code.</b> Six executable skills with SARIF + CBOM output.</p>
+      <p><code>Python</code> · <code>Agent Skills</code> · ✅ 39/39 evals</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/pqc-ast/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/pqc-ast">pqc-ast</a></h3>
+      <p><b>Inventory your crypto before you migrate it blind.</b> Tree-sitter scanner for quantum-vulnerable cryptography in 6 languages.</p>
+      <p><code>Rust</code> · <code>Tree-sitter</code> · ✅ 15/15 tests</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/agent-security-suite/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/agent-security-suite">agent-security-suite</a></h3>
+      <p><b>Four tools that harden local AI-agent workflows.</b> mcp-lock, pii-shield, env-ghost, slop-guard.</p>
+      <p><code>Rust</code> · <code>Security Tools</code> · ✅ 33/33 tests</p>
+    </td>
+  </tr>
 </table>
 
-Every repository includes CI, CodeQL, OpenSSF Scorecard, signed release workflows, architecture docs, and runnable examples with real output.
-
-## What I Work On
-
-- **MCP infrastructure** — reliability, schema integrity, and guardrails for tool-using agents
-- **Post-quantum readiness** — cryptographic inventory (CBOM) and migration planning
-- **Supply-chain security** — dependency risk, typosquat/slopsquat defence, CI hardening
-- **Detection engineering** — Microsoft Sentinel, KQL threat hunting
-
-## Core Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-7C3AED?style=flat-square&logo=anthropic&logoColor=white)
-![Post-Quantum](https://img.shields.io/badge/Post--Quantum_Crypto-0284C7?style=flat-square&logo=letsencrypt&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![KQL](https://img.shields.io/badge/KQL-512BD4?style=flat-square&logo=databricks&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-7C3AED?style=for-the-badge&logo=anthropic&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
 
-## Engineering Principles
+## 📊 GitHub Stats
 
-- **Evidence over claims** — real demo output, published test counts, documented limitations
-- **Secure by default** — least privilege, pinned dependencies, verified releases
-- **Built for pipelines** — SARIF and CBOM output that existing security tooling already understands
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=raghavkhandal72-coder&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavkhandal72-coder&layout=compact&theme=tokyonight&hide_border=true&hide=html,css&langs_count=6" alt="Top languages" height="165" />
+
+</div>
 
 ---
 
 <div align="center">
 
-Open to collaboration on agent security, MCP tooling, and PQC migration.
-Reach me on [LinkedIn](https://www.linkedin.com/in/raghav-khandal/) or at [raghavkhandal72@gmail.com](mailto:raghavkhandal72@gmail.com).
+**Building in the open, one tool at a time.**
+If a project helps you, a ⭐ helps other developers find it.
 
 </div>
