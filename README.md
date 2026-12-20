@@ -60,7 +60,7 @@ const raghav = {
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/agent-security-suite/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/agent-security-suite">agent-security-suite</a></h3>
       <p><b>Four tools that harden local AI-agent workflows.</b> mcp-lock, pii-shield, env-ghost, slop-guard.</p>
-      <p><code>Rust</code> · <code>Security Tools</code> · ✅ 60/60 tests</p>
+      <p><code>Rust</code> · <code>Security Tools</code> · ✅ 74/74 tests</p>
     </td>
   </tr>
 </table>
