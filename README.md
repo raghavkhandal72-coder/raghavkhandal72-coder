@@ -47,14 +47,14 @@ const raghav = {
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/cybersec-agent-skills/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/cybersec-agent-skills">cybersec-agent-skills</a></h3>
-      <p><b>Security skills for AI agents that run real code.</b> Six executable skills with SARIF + CBOM output.</p>
+      <p><b>Security skills for AI agents that run real code.</b> Eight executable skills with SARIF + CBOM output.</p>
       <p><code>Python</code> · <code>Agent Skills</code> · ✅ 56/56 evals</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/pqc-ast/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/pqc-ast">pqc-ast</a></h3>
-      <p><b>Inventory your crypto before you migrate it blind.</b> Tree-sitter scanner for quantum-vulnerable cryptography in 6 languages.</p>
+      <p><b>Inventory your crypto before you migrate it blind.</b> Tree-sitter scanner for quantum-vulnerable cryptography in 10 languages.</p>
       <p><code>Rust</code> · <code>Tree-sitter</code> · ✅ 79/79 tests</p>
     </td>
     <td width="50%" valign="top">
