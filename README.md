@@ -75,17 +75,6 @@ I'm a security engineer focused on the infrastructure layer of AI agents — the
 | **Supply-chain security** | Slopsquatting/typosquat defense, CI hardening, SHA-pinned actions |
 | **Detection engineering** | Microsoft Sentinel, KQL hunting, threat detection |
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=raghavkhandal72-coder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghavkhandal72-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=raghavkhandal72-coder&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
 ---
 
 <div align="center">
