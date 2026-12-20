@@ -48,7 +48,7 @@ const raghav = {
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/cybersec-agent-skills/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/cybersec-agent-skills">cybersec-agent-skills</a></h3>
       <p><b>Security skills for AI agents that run real code.</b> Eight executable skills with SARIF + CBOM output.</p>
-      <p><code>Python</code> · <code>Agent Skills</code> · ✅ 56/56 evals</p>
+      <p><code>Python</code> · <code>Agent Skills</code> · ✅ 67/67 evals</p>
     </td>
   </tr>
   <tr>
@@ -60,7 +60,7 @@ const raghav = {
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/agent-security-suite/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/agent-security-suite">agent-security-suite</a></h3>
       <p><b>Four tools that harden local AI-agent workflows.</b> mcp-lock, pii-shield, env-ghost, slop-guard.</p>
-      <p><code>Rust</code> · <code>Security Tools</code> · ✅ 51/51 tests</p>
+      <p><code>Rust</code> · <code>Security Tools</code> · ✅ 54/54 tests</p>
     </td>
   </tr>
 </table>
