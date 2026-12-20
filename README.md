@@ -55,7 +55,7 @@ const raghav = {
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/pqc-ast/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/pqc-ast">pqc-ast</a></h3>
       <p><b>Inventory your crypto before you migrate it blind.</b> Tree-sitter scanner for quantum-vulnerable cryptography in 6 languages.</p>
-      <p><code>Rust</code> · <code>Tree-sitter</code> · ✅ 70/70 tests</p>
+      <p><code>Rust</code> · <code>Tree-sitter</code> · ✅ 79/79 tests</p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/raghavkhandal72-coder/agent-security-suite/main/assets/logo.svg" width="26" align="center" /> <a href="https://github.com/raghavkhandal72-coder/agent-security-suite">agent-security-suite</a></h3>
