@@ -1,23 +1,42 @@
+```text
+++========---------====+++====================   raghav@github
++++========----=+*#%@@@@@@%%%*+===============   --------------
+++++++======+*%@@@@@@@@@@@@@@@@#*++=====+=====   OS: ................ Security Engineering, AI Agents
++++++++++++#@@@@@@@@@@@@@@@@@@@@@@@*++++++++++   Role: .............. Security Engineer
+++++++++++#@@@@@@@@@@@@@@@@@@@@@@@@@%***++++++   Focus: ............. MCP Infrastructure, Agent Hardening
++++++++++*@@@@@@@@@@@@@@@@@@@@@@@@@@@%*****+++   Kernel: ............ Post-Quantum Crypto, Supply Chain
+++++++***%@@@@@@@@@@@@@@@@%%%%@@@@@@@#****++++   IDE: ............... VS Code, Claude Code, Cursor
++**+*****@@@@@@@@%#**++*+++++**#%@@@@#****++++
++********#@@@@%*++======++++++**#@@@%*****++++   Languages.Programming: Rust, Python
+*****##***%@@#*++++=======+++****@@@#******+++   Languages.Computer: .. SARIF, CycloneDX, KQL, YAML
+*****####*#@%*###%%%*+===*%%%%%%##@@*+*****+++   Languages.Real: ...... Hindi, English
+*****###**%@*+*#%%@%#+==+*%%@@%%#*%@*++****+++
+********+#*%++*#**##*++++*#%%###**#@#*++****++   Building: .......... AI Agent Security Ecosystem
+******+++*+*+++=+++++===+++*+++++**#+#++****++     mcp-keepalive ...... MCP crash recovery (12/12 tests)
+***+++++++#*++=====+++===+**+===++*##*=++****+     cybersec-skills .... executable skills (39/39 evals)
+**+++++++++**++++++++*+++****++++****==+++****     pqc-ast ............ crypto inventory (15/15 tests)
+*+++==++++++++++++*******##*#*+++*+=====++****     agent-sec-suite .... 4 hardening tools (33/33 tests)
+*++====++++++++++*###*****##%#++*+----==++****
+++++==++=++++++++++++++*+***+++*+=---===+++***   Detection: ......... Microsoft Sentinel, KQL Hunting
++++++++++++++=+**+++==+++++++***=--=====+++*++   Hobbies: ........... Open Source, Security Research
++++++++++++-#++++**+++++++++****=-====++++****
+****++++++--@@%++++**#####******%-=##********+   Contact
+###***#%#-.=@%*+++++++******++**%-:+@@@@%##***     Email: ........... raghavkhandal72@gmail.com
+%%%%@@%#-..-%#+++++++++++++++++#+..:==+*#%%%%#     LinkedIn: ........ in/raghav-khandal
+@%#+=--:....+#+++++++++**+++++**...:--::::-=*#     GitHub: .......... raghavkhandal72-coder
+=-:::::-....-#*+===++++++++++**:..:=-:::::::--
+:::::::-:...:-#*+==========+*+::::=---:::-----
+:::::::-:...::-**+=====+++=-:::==-=-----:-----
+:::::-:-::----:-+**+++***=::::-:---:-----:--=-
+```
+
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Raghav Khandal — Security Engineer · AI Agent Infrastructure" />
-
-<br/>
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghav-khandal/)
-[![Email](https://img.shields.io/badge/Email-raghavkhandal72%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raghavkhandal72@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-raghavkhandal72--coder-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raghavkhandal72-coder)
+[![Email](https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raghavkhandal72@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raghavkhandal72-coder)
 
 </div>
-
-## 👋 About
-
-I'm a security engineer focused on the infrastructure layer of AI agents — the part that decides whether an agent workflow survives a crash, resists a poisoned tool, keeps secrets out of prompts, and stays ready for the post-quantum transition. My open-source work is small, single-purpose, heavily tested tools: no accounts, no telemetry, no cloud dependency.
-
-- 🔭 Currently building the **AI Agent Security Ecosystem** below
-- 🛡️ Background in detection engineering — Microsoft Sentinel & KQL hunting
-- 🦀 Rust for systems tools, Python for agent skills and automation
-- 🌱 Interested in MCP reliability, agent hardening, and PQC migration
 
 ## 🚀 Featured Open Source — AI Agent Security Ecosystem
 
@@ -64,16 +83,6 @@ I'm a security engineer focused on the infrastructure layer of AI agents — the
 ![KQL](https://img.shields.io/badge/KQL-512BD4?style=for-the-badge&logo=databricks&logoColor=white)
 
 </div>
-
-## 🔭 Focus Areas
-
-| Area | What I work on |
-|---|---|
-| **Agent reliability** | MCP session survival, crash recovery, request replay |
-| **Agent security** | Tool-schema integrity, PII/secret redaction, secrets injection |
-| **Post-quantum readiness** | Crypto inventory, CBOM generation, migration planning |
-| **Supply-chain security** | Slopsquatting/typosquat defense, CI hardening, SHA-pinned actions |
-| **Detection engineering** | Microsoft Sentinel, KQL hunting, threat detection |
 
 ---
 
