@@ -1702,3 +1702,4 @@ test line 4
 [2026-12-20 16:08:56 UTC] soar: execute automated sub-second containment playbook (seq_28364)
 [2026-12-20 22:22:57 UTC] metrics: ingest distributed honeypot TCP/UDP packet logs (seq_31378)
 [2026-12-21 10:32:36 UTC] kernel: inspect DOCKER-USER netfilter chain quarantine metrics (seq_2753)
+[2026-12-21 20:14:18 UTC] telemetry: sync threat intelligence IOC stream from AbuseIPDB (seq_18649)
