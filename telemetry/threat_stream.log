@@ -1709,3 +1709,4 @@ test line 4
 [2026-12-23 09:57:49 UTC] kernel: inspect DOCKER-USER netfilter chain quarantine metrics (seq_14789)
 [2026-12-23 17:54:04 UTC] metrics: ingest distributed honeypot TCP/UDP packet logs (seq_5535)
 [2026-12-23 23:43:21 UTC] kql: optimize Azure Sentinel detection correlation queries (seq_12833)
+[2026-12-24 10:21:21 UTC] ebpf: update kernel packet probe filter tracepoint hooks (seq_6516)
